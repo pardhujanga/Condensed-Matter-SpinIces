@@ -21,15 +21,39 @@ This is the simplest system that can be studied in Condensed Matter. Just a chai
 
 <figure> 
   <img src = "Images/1D Chain energy spectrum.png" style = "width:600px; height:450px"> 
-  <figcaption> Fig.1 This is a plot of the energies of the eigenstates of the 1D chain. The doubling (except the ends) seen in this is because of the way I plot the energies in increasing order. They correspond to the positive and negative wavevectors of the same magnitude, but due to the range of the first Brillouin Zone the highest and lowest values only appear once. </figcaption>
+  <figcaption> Fig.1 This is a plot of the energies of the eigenstates of the 1D chain. The doubling (except the ends) seen in this is because of the way I plot the energies in increasing order. They correspond to the positive and negative wavevectors of the same magnitude, but due to the range of the first Brillouin Zone the highest and lowest values only appear once. The values from the analytical solution match the computed ones exactly. </figcaption>
 </figure>
 
-Changes:
+<figure> 
+  <img src = "Images/1D chain bandstructure (full BZ).png" style = "width:600px; height:450px"> 
+  <figcaption> Fig.2 This is a plot of the band structure of the 1D chain over the first Brillouin Zone. This looks pretty similar to the energy spectrum as it is essentially the band structure folded on itself over the origin. The way I've plotted it makes it so. Not a general thing by any means. Another reason is the simplicity of the system, with only one symmetry direction. </figcaption>
+</figure>
+
+Changes: In a lot of places I changed "np.array(range(x))" to the more succinct "np.arange(x)"
 
 ## <a href="2D linearized square lattice (with periodic boundary conditions).py"> 2D square lattice </a>
 This was the next step up. The same one electron system, scaled up into 2D (In hindsight, a Kagome lattice would have been a more appropriate system). Once again, the idea was to have a uniform hopping parameter for both directions, restricted to nearest neighbour. From here on out, I left it out of the code.
 
-The linearization.
+The linearization was a necessity to make things work with the standard matrix solvers. Otherwise, the matrix from of the Hamiltonian would be a 4D object for a 2D lattice. That was decently challenging task for me back in the day to figure out. This allows the Hamiltonian to be solved as a 2D matrix and I could then extract the information from it.
+
+### Why does the linearization work?
+Give details here!
+
+<figure> 
+  <img src = "Images/2D square lattice (with PBC) energy spectrum.png" style = "width:600px; height:450px"> 
+  <figcaption> Fig.3 This is a plot of the energies of the eigenstates of the 2D square lattice. Once again, the values from the analytical solution match the computed ones exactly, which partly makes discerning the two plots more difficult. (Note for self: perhaps a "error" plot might be more illustrative to show the close matching. Useful for the magnetic monopole system as well.)</figcaption>
+</figure>
+
+<figure> 
+  <img src = "Images/2D square lattice (with PBC) bandstructure.png" style = "width:600px; height:450px"> 
+  <figcaption> Fig.4 This is a plot of the band structure of the 2D square lattice. The behaviour along both the axes of the lattice (reciprocal lattice to be accurate) is identical. This is due to the rotational symmetry of the lattice. </figcaption>
+</figure>
+
+
+The program for this system is now using Numba. It was something I started using and accounting for while programming the next system, so I included the details there.
+
+## <a href="2D linearized square lattice (in uniform magnetic field).py"> 2D square lattice </a>
+
 
 
 
