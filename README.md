@@ -55,7 +55,24 @@ The program for this system is now using Numba. It was something I started using
 ## <a href="2D linearized square lattice (in uniform magnetic field).py"> 2D square lattice in uniform magnetic field</a>
 This system has a uniform magnetic field perpendicular to the lattice. This results in some very distinctive Landau level like eigenfunctions, with the electron density concentrated around the edges. This is the last well-known system I explored before moving on to newer ideas. The highlight from this system was the recreation of <a href="https://en.wikipedia.org/wiki/Hofstadter%27s_butterfly">Hofstatder butterfly</a>. It is essentially a plot of how the energy levels change as the magnetic flux ratio. I essentially ploted them as a band for each energy level so that it's evolution can be followed clearly.
 
-This was where I originally started to include Numba in my code. 
+This was where I originally started to include Numba in my code. I rewrote the code to optimise it for Numba's nopython mode. This is one of the reasons for the Hamiltonian builder being a function. The key differnce to the Hamiltonian function in this program and the rest is calling the matrix eigenvector solver within the Hamiltonian function. This allows Numba to be useful as the Hamiltonian is solved for various magnetic flux ratios to get the numbers for the Hofstadter butterfly. Otherwise, putting the solver within the Hamiltonian function slows down the computation slighlty. Another differce is that I used numpy linalg module instead of the scipy linalg for this program as only the numpy linalg is compatible with Numba. I used scipy linalg elsewhere because it is more flexible and is better for playing around with.
+
+<figure> 
+  <img src = "Images/2D square lattice (with uniform magnetic field) bandstructure (60x60).png" style = "width:600px; height:450px"> 
+  <figcaption> Fig.5 This is a plot of the band structure of the 2D square lattice with a uniform magnetic field. The behaviour along both the axes of the lattice (reciprocal lattice to be accurate) is identical. This is due to the rotational symmetry of the lattice.  </figcaption>
+</figure>
+
+<figure> 
+  <img src = "Images/2D square lattice (with uniform magnetic field) bandstructure (Flux Ratio 0.5pi)(60x60).png" style = "width:600px; height:450px"> 
+  <figcaption> Fig.6 This is a plot of the band structure of the 2D square lattice with a uniform magnetic field, specifically at flux ratio 0.5pi. I am not sure abouut why there are flat blocks in along Gamma to X and X to M </figcaption>
+</figure>
+
+<figure> 
+  <img src = "Images/Hoftstadter butterfly (20x20 lattice) with labels.png" style = "width:600px; height:450px">
+  <figcaption> Fig.7 This is a plot of the energy levels against varying magnetic flux ratio for a 20x20 lattice. This was originally discovered by Douglas Hofstadter and is an example of fractal structure. </figcaption>
+</figure>
+
+
 
 ## <a href="n-gon Chain.py"> N-gon chain</a>
 
