@@ -68,7 +68,7 @@ This was where I originally started to include Numba in my code. I rewrote the c
 </figure>
 
 <figure> 
-  <img src = "Images/Hofstadter butterfly (20x20 lattice) with labels.png" style = "width:600px; height:450px">
+  <img src = "Images/Hofstatder butterfly (20x20 lattice) with labels.png" style = "width:600px; height:450px">
   <figcaption> Fig.7 This is a plot of the energy levels against varying magnetic flux ratio for a 20x20 lattice. This was originally discovered by Douglas Hofstadter and is an example of fractal structure. </figcaption>
 </figure>
 
