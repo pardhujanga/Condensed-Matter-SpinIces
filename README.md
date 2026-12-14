@@ -63,12 +63,12 @@ This was where I originally started to include Numba in my code. I rewrote the c
 </figure>
 
 <figure> 
-  <img src = "Images/2D square lattice (with uniform magnetic field) bandstructure (Flux Ratio 0.5pi)(60x60).png" style = "width:600px; height:450px"> 
+  <img src = "Images/2D square lattice (with uniform magnetic field) bandstructure (Flux Ratio 0.5pi) (60x60).png" style = "width:600px; height:450px"> 
   <figcaption> Fig.6 This is a plot of the band structure of the 2D square lattice with a uniform magnetic field, specifically at flux ratio 0.5pi. I am not sure abouut why there are flat blocks in along Gamma to X and X to M </figcaption>
 </figure>
 
 <figure> 
-  <img src = "Images/Hoftstadter butterfly (20x20 lattice) with labels.png" style = "width:600px; height:450px">
+  <img src = "Images/Hofstadter butterfly (20x20 lattice) with labels.png" style = "width:600px; height:450px">
   <figcaption> Fig.7 This is a plot of the energy levels against varying magnetic flux ratio for a 20x20 lattice. This was originally discovered by Douglas Hofstadter and is an example of fractal structure. </figcaption>
 </figure>
 
