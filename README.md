@@ -52,8 +52,24 @@ Give details here!
 
 The program for this system is now using Numba. It was something I started using and accounting for while programming the next system, so I included the details there.
 
-## <a href="2D linearized square lattice (in uniform magnetic field).py"> 2D square lattice </a>
+## <a href="2D linearized square lattice (in uniform magnetic field).py"> 2D square lattice in uniform magnetic field</a>
+This system has a uniform magnetic field perpendicular to the lattice. This results in some very distinctive Landau level like eigenfunctions, with the electron density concentrated around the edges. This is the last well-known system I explored before moving on to newer ideas. The highlight from this system was the recreation of <a href="https://en.wikipedia.org/wiki/Hofstadter%27s_butterfly">Hofstatder butterfly</a>. It is essentially a plot of how the energy levels change as the magnetic flux ratio. I essentially ploted them as a band for each energy level so that it's evolution can be followed clearly.
 
+This was where I originally started to include Numba in my code. 
+
+## <a href="n-gon Chain.py"> N-gon chain</a>
+
+## <a href="2D linearized square lattice (with a magnetic monopole in plane).py"> 2D square lattice with a magnetic monopole in the plane</a>
+
+## <a href="2D linearized square lattice (with monopole lattice).py"> 2D square lattice with a monopole lattice in the interstices</a>
+
+## <a href="3D linearized pyrochlore lattice.py"> 3D linearized pyrochlore lattice </a>
+
+## <a href="3D linearized pyrochlore lattice (with magnetic monopole lattice).py"> 3D linearized pyrochlore lattice with a magnetic monopole lattice </a>
+
+## <a href="Calculating Chern Number.py"> Calculating the Chern Number </a>
+
+## <a href="Bott Index.py"> Calculating the Bott Index </a>
 
 
 
