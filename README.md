@@ -41,7 +41,7 @@ Give details here!
 
 <figure> 
   <img src = "Images/2D square lattice (with PBC) energy spectrum.png" style = "width:600px; height:450px"> 
-  <figcaption> Fig.3 This is a plot of the energies of the eigenstates of the 2D square lattice. Once again, the values from the analytical solution match the computed ones exactly, which partly makes discerning the two plots more difficult. (Note for self: perhaps a "error" plot might be more illustrative to show the close matching. Useful for the magnetic monopole system as well.)</figcaption>
+  <figcaption> Fig.3 This is a plot of the energies of the eigenstates of the 2D square lattice. Once again, the values from the analytical solution match the computed ones exactly, which partly makes discerning the two plots more difficult. The flatness at the centre might be due to the the Cos + Cos = 0 solutions. There should be 40 of them. Will check and update. (Note for self: perhaps an "error" plot might be more illustrative to show the close matching. Useful for the magnetic monopole system as well.) </figcaption>
 </figure>
 
 <figure> 
@@ -72,6 +72,13 @@ This was where I originally started to include Numba in my code. I rewrote the c
   <figcaption> Fig.7 This is a plot of the energy levels against varying magnetic flux ratio for a 20x20 lattice. This was originally discovered by Douglas Hofstadter and is an example of fractal structure. </figcaption>
 </figure>
 
+
+### Questions I have about this
+I've not looked at these questions yet, but I think they are interesting:
+1. Is there an analytical solution for the energy spectrum? Is it possible for an arbitrary magnetic flux ratio?
+2. Why does energy of the ground state rise as the magnetic flux ratio gets closer to pi?
+3. In terms of computational efficiency, what is the optimal L (lattice size) vs g (gradations in B)? What allows you to see the nicest Hofstadter butterfly for the effort it in?
+4. I need to read more about the Hofstadter butterfly. What does it represent beyond what it says on the label? Is there a reason for the fractal nature?
 
 
 ## <a href="n-gon Chain.py"> N-gon chain</a>
